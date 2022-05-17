@@ -6,4 +6,6 @@ Here is my documentation.
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
+Please email any questions to:
+
 [nataliemarin127@gmail.com](mailto:nataliemarin127@gmail.com)
