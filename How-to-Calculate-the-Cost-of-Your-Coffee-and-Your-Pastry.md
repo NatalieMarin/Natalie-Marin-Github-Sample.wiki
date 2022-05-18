@@ -8,7 +8,14 @@
 ### Summary
 This section describes how to launch the calculator application.
 ### Detailed Overview 
-One of the native applications on your phone is a calculator. Like a physical calculator, you can use the calculator application on your phone to perform a variety of mathematical functions. Most often, you will use the application to add, subtract, multiply, and divide numbers. 
+One of the native applications on your phone is a calculator. Like a physical calculator, you can use the calculator application on your phone to perform a variety of mathematical functions.
+
+You can use the application to:
+* Add numbers 
+* Subtract numbers
+* Multiply numbers
+* Divide numbers
+
 ### Steps
 1. Press and hold the button on the right side to turn on your phone.
 2. Enter your password to unlock your phone.
