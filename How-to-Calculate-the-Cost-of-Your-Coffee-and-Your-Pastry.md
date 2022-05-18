@@ -6,21 +6,22 @@
 
 ##  The Calculator Application
 ### Summary
+This section describes how to launch the calculator application.
+### Detailed Overview 
 One of the native applications on your phone is a calculator. Like a physical calculator, you can use the calculator application on your phone to perform a variety of mathematical functions. Most often, you will use the application to add, subtract, multiply, and divide numbers. 
-### Prerequisites 
-Turn on your phone. 
 ### Steps
-1. Enter your password to unlock your phone.
-2. Press the icon on your home screen that looks like a calculator. 
+1. Press and hold the button on the right side to turn on your phone.
+2. Enter your password to unlock your phone.
+3. Press the icon on your home screen that looks like a calculator. 
 ### Result
 You have launched the calculator application.
 
 
 ##  Calculating the Sum 
 ### Summary
-To calculate the total cost of the coffee and pastry, you will have to calculate the sum of the costs.
+To calculate the total cost of the coffee and pastry, you must calculate the sum of the costs.
 ### Prerequisites 
-Open the calculator application.
+Launch the calculator application.
 ### Steps
 1. Type the numerical value of the cost of the coffee.
 2. Press the plus sign (+).
