@@ -12,5 +12,12 @@ To launch the calculator application, press the icon on your phone that looks li
 
 
 ###  Calculating the Sum 
+To calculate the total cost of the coffee and pastry, you will have to calculate the sum of the costs.
 
+1. Type the cost of the coffee ($1)
+2. Press the plus sign (+)
+3. Type the cost of the pastry ($3)
+4. Press the equals sign (=) 
+
+The final number is the total cost.
 
