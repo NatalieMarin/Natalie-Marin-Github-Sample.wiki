@@ -18,7 +18,7 @@ You can use the application to:
 * Multiply numbers
 * Divide numbers
 
-To perform scientific calculations, turn your phone to a horizontal angle.
+To perform scientific calculations, rotate your phone to a horizontal angle.
 
 ## Launching the Application
 ### Summary
