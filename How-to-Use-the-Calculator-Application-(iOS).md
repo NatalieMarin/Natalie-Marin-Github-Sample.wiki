@@ -1,4 +1,4 @@
-# How to Use the Calculator Application (iOS)
+# How to Calculate a Sum Using the Calculator Application (iOS End User Guide)
 
 ##  Table of Contents
 1. [Features of the Calculator Application](#Features-of-the-Calculator-Application)
